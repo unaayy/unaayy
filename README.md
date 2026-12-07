@@ -21,5 +21,5 @@ Software and Web Developer focused on **backend engineering, relational database
 
 #### 📫 Connect
 
-* **GitHub:** [github.com/unaymc](https://github.com/unaymc)
+* **GitHub:** [github.com/unaymc](https://github.com/unaay)
 * **LinkedIn:** [linkedin.com/in/tu-usuario](https://linkedin.com/in/unai-martinez)
